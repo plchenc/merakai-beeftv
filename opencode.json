@@ -1,0 +1,89 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "issCoding": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "issCoding",
+      "options": {
+        
+        "baseURL": "http://isscoding.nat100.top",
+        "headers": {
+          
+          "Authorization": "Bearer 5cd5d756af7d4d8b91bdde96b87a76c8.iSey8AOac11XKpHc"
+        }
+      },
+      "models": {
+        "0528-glm-5.2": {
+          
+          "name": "0528-glm-5.2"
+        },
+         "GLM-5.3-Flash": {
+          "name": "GLM-5.3-Flash"
+        }
+      }
+    },
+     "kimi": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "kimi",
+      "options": {
+        
+        "baseURL": "https://sparkcard.superapex.cn/v1",
+        "headers": {
+          
+          "Authorization": "Bearer sk-VqzpoKjJt20tJtCCBioH2y87DSVCtaKjpQ6HizvAB3VjryOg"
+        }
+      },
+      "models": {
+        "kimi-k3": {
+          
+          "name": "kimi-k3"
+        }
+      }
+    },
+    "tokenhub": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "tokenhub",
+      "options": {
+        
+        "baseURL": "http://localhost:8080/v1",
+        "headers": {
+          
+          "Authorization": "Bearer sk_sPrre0Dg0AbqJQnYm3HFhIJBWO2OZI-ImbOzwve0_kTG_hX4"
+        }
+      },
+      "models": {
+        "deepseek/deepseek-v4.1-flash-1017": {
+          
+          "name": "deepseek/deepseek-v4.1-flash-1017"
+        },
+        "nvidia/nemotron-3-ultra-550b-a55b0-freeze": {
+          
+          "name": "nemotron-3"
+        },
+        "qiniu/conatus-free": {
+          
+          "name": "qiniu/conatus-free"
+        }
+      }
+    },
+    "128cluster": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "128cluster",
+      "options": {
+        
+        "baseURL": "https://tokenapi.isscloud.cn/v1",
+        "headers": {
+          
+          "Authorization": "Bearer 1796367491260Y6scnzRh9phQB89IH5vKsCm"
+        }
+      },
+      "models": {
+        
+         "DeepSeek-V4.1-Flash-1204": {
+          "name": "DeepSeek-V4.1-Flash-1204"
+        }
+      }
+    }
+  }
+}
+
